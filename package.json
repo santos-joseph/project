@@ -1,0 +1,35 @@
+{
+  "name": "finance-backend",
+  "version": "1.0.0",
+  "description": "Personal Finance Management Backend API",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "seed": "node src/seeds/seedData.js",
+    "build": "echo 'Build successful'"
+  },
+  "keywords": [
+    "finance",
+    "express",
+    "mongodb",
+    "mongoose"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.6.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "dotenv": "^16.3.1",
+    "joi": "^17.10.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "express-async-errors": "^3.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
